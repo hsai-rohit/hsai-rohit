@@ -1,52 +1,58 @@
 <h1 align="center">Hi 👋, I'm H. Sai Rohit</h1>
 
 <p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?size=22&duration=3500&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Computer+Science+%26+Engineering+Graduate;Data+Engineering+%E2%80%A2+Applied+AI;Python+%E2%80%A2+SQL+%E2%80%A2+FastAPI"
-    alt="Computer Science and Engineering graduate focused on data engineering and applied AI"
-  />
+  <strong>Computer Science Graduate · DataOps · DevOps · Cloud · MLOps</strong>
 </p>
 
-## 👨‍💻 About Me
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?size=21&duration=3500&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Python+%E2%80%A2+Linux+%E2%80%A2+SQL;FastAPI+%E2%80%A2+Docker+%E2%80%A2+GitLab+CI;Google+Cloud+Vertex+AI+%E2%80%A2+Microsoft+Azure"
+       alt="Python, Linux, SQL, FastAPI, Docker, GitLab CI, Google Cloud Vertex AI, and Microsoft Azure" />
+</p>
 
-I'm a 2025 Computer Science and Engineering graduate from **Sir C. R. Reddy College of Engineering**. I build projects that turn raw data into something people can query, analyze, and use.
+## About Me
 
-- 🔭 My projects cover local data exploration, data pipelines, and natural language processing.
-- 🌱 I'm developing my skills in data engineering and local AI inference.
-- 🎯 I'm interested in entry-level **Data Engineering** and **AI/ML** roles.
+I'm a Computer Science and Engineering graduate from **Sir C. R. Reddy College of Engineering**. At **Sigmoid**, I developed a Google Cloud Vertex AI portal that brings pipeline monitoring, cost estimation, centralized logging, and model deployment into one interface.
 
-## 🛠️ Technical Skills
+- **DataOps Intern · Sigmoid** — Built and presented the MLOps portal and completed hands-on assignments in cloud infrastructure, CI/CD, automation, and observability.
+- **Data Analytics Intern · Datavalley Inc** — Used Python to clean data, explore patterns, and create visualizations for internal reporting.
+- **Open to** entry-level DataOps, DevOps, Cloud, and MLOps engineering roles.
+
+## Flagship Project · Vertex AI MLOps Portal
+
+Built a single-page portal with **6 modules and 19 REST API routes** for monitoring pipeline runs, estimating costs, viewing logs, registering models, deploying models, and managing endpoints.
+
+- Used **SQLite caching and incremental synchronization** so dashboard page loads make **zero direct calls to the Vertex AI API**.
+- Built a reusable **Python logging SDK** for structured JSON logs and pipeline-level tracing in Google Cloud Logging.
+- Containerized the application with **Docker** and configured **GitLab CI** for linting, builds, and testing. **237 automated tests passed in mock mode**.
+
+**Stack** · Python, FastAPI, React, Google Cloud Vertex AI, SQLite, Docker, GitLab CI, pytest
+
+## Technical Skills
 
 <p>
-  <img
-    src="https://skillicons.dev/icons?i=python,java,fastapi,sqlite,react,docker,git,githubactions"
-    alt="Python, Java, FastAPI, SQLite, React, Docker, Git, and GitHub Actions"
-  />
+  <img src="https://skillicons.dev/icons?i=python,bash,linux,fastapi,react,docker,kubernetes,terraform,gcp,azure,git,gitlab"
+       alt="Python, Bash, Linux, FastAPI, React, Docker, Kubernetes, Terraform, Google Cloud, Azure, Git, and GitLab" />
 </p>
 
-**Data and ML** · SQL, pandas, NumPy, scikit-learn, NLTK
+- **Scripting and data** · Python, Bash, SQL
+- **Cloud and DevOps** · Google Cloud, Microsoft Azure, Linux, Docker, Kubernetes, Terraform, GitLab CI
+- **APIs, testing, and observability** · FastAPI, REST APIs, React, pytest, Prometheus
 
-## 📌 Featured Projects
+## Public Projects
 
 | Project | What it does |
 | --- | --- |
-| [AI Data Agent](https://github.com/hsai-rohit/AI-Data-Agent) | A local-first app for exploring CSV and multi-sheet Excel files with read-only SQL. Built with FastAPI, React, and SQLite, with optional local LLM support. |
-| [Real-Time E-Commerce Data Platform](https://github.com/hsai-rohit/real-time-ecommerce-data-platform) | A DataOps project that processes synthetic e-commerce data in batches. Azure storage integration is in progress. |
-| [Sentiment Analysis on Social Media Data](https://github.com/hsai-rohit/Sentiment-Analysis-on-Social-Media-Data) | An NLP project that classifies tweets as positive or negative using TF-IDF, logistic regression, and Naive Bayes. |
+| [AI Data Agent](https://github.com/hsai-rohit/AI-Data-Agent) | Explores CSV and multi-sheet Excel files locally using read-only SQL, with optional local LLM support. Built with FastAPI, React, and SQLite. |
+| [Real-Time E-Commerce Data Platform](https://github.com/hsai-rohit/real-time-ecommerce-data-platform) | Processes synthetic e-commerce data in batches, with Azure storage integration in progress. |
+| [Sentiment Analysis on Social Media Data](https://github.com/hsai-rohit/Sentiment-Analysis-on-Social-Media-Data) | Classifies tweets as positive or negative using TF-IDF, logistic regression, and Naive Bayes. |
 
-## 📊 GitHub Activity
+## GitHub Activity
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=hsai-rohit&show_icons=true&theme=github_dark"
-    alt="GitHub statistics for hsai-rohit"
-    height="165"
-  />
-  <img
-    src="https://streak-stats.demolab.com?user=hsai-rohit&theme=github-dark-blue"
-    alt="GitHub contribution streak for hsai-rohit"
-    height="165"
-  />
+  <img src="https://streak-stats.demolab.com?user=hsai-rohit&theme=github-dark-blue"
+       alt="GitHub contribution streak for hsai-rohit" />
 </p>
 
-<!-- Add your LinkedIn or professional email here if you want it public. -->
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/hsairohit/)
